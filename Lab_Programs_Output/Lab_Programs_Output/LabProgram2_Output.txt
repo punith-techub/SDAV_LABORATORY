@@ -1,0 +1,54 @@
+Mean = 7.0000 (Theory: np=7.0)
+
+np.float64(4.550000000000001)
+np.float64(53.55)
+np.float64(0.14064216928154866)
+np.float64(0.9468333856370539)
+np.float64(0.18440118638393144)
+Lambda: 1
+Theoretical mean: 1.0
+Simulated mean: 0.97
+
+Lambda: 3
+Theoretical mean: 3.0
+Simulated mean: 3.0136
+
+Lambda: 5
+Theoretical mean: 5.0
+Simulated mean: 4.9876
+
+Lambda: 10
+Theoretical mean: 10.0
+Simulated mean: 10.0718
+
+
+np.float64(10.0)
+np.float64(10.063)
+Poisson(λ=1): Th.Mean=1.0, Sim.Mean=0.976
+Poisson(λ=3): Th.Mean=3.0, Sim.Mean=2.998
+Poisson(λ=5): Th.Mean=5.0, Sim.Mean=5.008
+Poisson(λ=10): Th.Mean=10.0, Sim.Mean=9.987
+
+np.float64(3.3333333333333335)
+np.float64(0.3)
+np.float64(0.16807000000000005)
+Geometric(p=0.3):
+  Mean = 1/p = 3.3333
+  P(X=1) = 0.3000
+  P(X>5) = 0.1681
+
+Distribution               Mean  Variance    E[X^2]  Skewness
+Binomial(20, 0.35)       7.0000    4.5500   53.5500    0.1406
+Poisson(5)               5.0000    5.0000   30.0000    0.4472
+Geometric(0.3)           3.3333    7.7778   18.8889    2.0319
+
+Estimated λ = 0.6100,  sample variance = 0.6110
+Observed: [109  65  22   3   1]
+Expected: [108.67  66.29  20.22   4.11   0.63]
+Chi-square = 0.0628, df = 1, p-value = 0.8021
+Binomial : true p = 0.35, fitted p = 0.3493
+Geometric: true p = 0.30, fitted p = 0.2938
+
+P(at least 18 of 20 correct) = 0.6769
+P(more than 15 requests in a second) = 0.0487
+Expected trials = 3.33, P(good model within 5 trials) = 0.8319
