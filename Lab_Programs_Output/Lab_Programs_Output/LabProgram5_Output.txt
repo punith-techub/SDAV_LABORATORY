@@ -1,0 +1,26 @@
+Pearson r (manual) = 0.998829
+Pearson r (scipy)  = 0.998829, p=0.000000
+
+byx = 4.6703  (Y on X slope)
+bxy = 0.2136  (X on Y slope)
+r²  = byx × bxy = 0.9977  (should = 0.9977)
+
+Line Y on X: y = 4.6703x + 36.4066
+Line X on Y: x = 0.2136y + -7.7600
+
+Predicted marks for 7.5 hours = 71.43
+
+Spearman ρ (manual) = 0.842424
+Spearman ρ (scipy)  = 0.842424
+
+Pearson r    = 0.9996  (p-value = 1.60e-13)
+Spearman rho = 1.0000
+
+Slope     = 3.0224 km per 1% charge
+Intercept = -0.9333 km
+Range = 3.0224 x Charge + -0.9333
+
+Predicted range at 75% charge = 225.75 km
+
+MSE      = 6.5952 km²  (RMSE = 2.5681 km)
+R² score = 0.9991
