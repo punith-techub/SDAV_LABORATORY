@@ -1,0 +1,30 @@
+One-Sample t-Test (μ₀=70): stat=2.1009, p=0.05951
+  -> FAIL TO REJECT H0 (α=0.05)
+  df=11, x̄=72.6667, s=4.3970
+  Manual t=2.1009, critical t=±2.2010
+  95% CI for the mean: (69.8730, 75.4604)
+
+Two-Sample t-Test: stat=2.8649, p=0.0103
+  -> REJECT H0 (α=0.05)
+  df=18, mean A=83.40, mean B=76.90
+  s_A=5.3583, s_B=4.7714
+
+Paired t-Test: stat=-22.5780, p=1.554e-09
+  -> REJECT H0 (α=0.05)
+  df=9, Mean diff = -7.1000, s_d = 0.9944
+
+Shapiro-Wilk, Scores             : p=0.9999
+Shapiro-Wilk, Group A            : p=0.7863
+Shapiro-Wilk, Group B            : p=0.9319
+Shapiro-Wilk, Paired differences : p=0.0325
+Levene (equal variances, A and B) : p=0.5761
+
+Chi-Square GoF (Dice Fairness): stat=5.1600, p=0.3967
+  -> FAIL TO REJECT H0 (α=0.05)
+  Critical value (df=5, α=0.05) = 11.0705
+
+Chi-Square Independence (df=1): stat=20.2800, p=6.69e-06
+  -> REJECT H0 (α=0.05)
+  Cramer's V = 0.2252
+  Expected counts: [[50.0, 150.0], [50.0, 150.0]]
+  Infection rate: vaccinated 15%, not vaccinated 35%
