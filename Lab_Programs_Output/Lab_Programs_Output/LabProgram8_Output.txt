@@ -1,0 +1,44 @@
+Months: 526 | Missing months: 5
+From Mar 1958 to Dec 2001, min = 313.40, max = 373.80 ppm
+Training months: 502 | Testing months: 24
+
+Seasonal index (ppm):
+Jan -0.02  Feb +0.63  Mar +1.42  Apr +2.50  May +2.92  Jun +2.28  Jul +0.74  Aug -1.32  Sep -3.04  Oct -3.14  Nov -2.05  Dec -0.92
+Trend: 315.45 -> 370.79 ppm
+Residual standard deviation = 0.283 ppm
+
+Simple exponential smoothing: alpha = 0.2 (fixed)
+Holt-Winters: alpha = 0.5662, beta = 0.0102, gamma = 0.1375
+
+Original series         ADF =   2.4442, p = 0.999 | KPSS = 3.9411, p = 0.01
+First difference        ADF =  -4.1659, p = 0.0007523 | KPSS = 0.0178, p = 0.10
+First + seasonal diff.  ADF =  -7.9934, p = 2.44e-12 | KPSS = 0.0584, p = 0.10
+
+ARMA(1, 1): AIC = 477.78
+ARMA(0, 2): AIC = 478.74
+ARMA(0, 1): AIC = 478.89
+ARMA(2, 2): AIC = 478.92
+ARMA(2, 1): AIC = 479.19
+ARMA(1, 2): AIC = 479.52
+ARMA(2, 0): AIC = 486.24
+ARMA(1, 0): AIC = 487.81
+ARMA(0, 0): AIC = 528.49
+
+Lowest AIC: ARMA(1, 1)
+ar.L1     0.2159
+ma.L1    -0.5517
+sigma2    0.1536
+Ljung-Box at lag 12: p = 2.496e-15
+
+ar.L1       0.2787
+ma.L1      -0.5987
+ma.S.L12   -0.8503
+sigma2      0.0933
+AIC = 251.25
+Ljung-Box p-values at lags 12 and 24: [0.6383, 0.6136]
+
+Method               MAE    RMSE   MAPE %
+Seasonal naive     1.882   2.066    0.508
+Holt-Winters       0.236   0.307    0.064
+Seasonal ARIMA     0.355   0.429    0.096
+Actual values inside the 95% interval: 24 of 24
